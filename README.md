@@ -38,25 +38,6 @@ It helps users perform various operations on electricity distribution data throu
 - Matrix Addition: Adds corresponding elements of two matrices.
 - Matrix Transpose: Converts rows into columns and columns into rows.
 
-⚙️ How to Run the Project
-
-1. Copy or download the project source code.
-
-2. Save the file as "electricity_analyzer.c".
-
-3. Open the terminal in the project folder.
-
-4. Compile the program:
-   
-   gcc electricity_analyzer.c -o electricity_analyzer
-
-5. Run the program:
-   
-   ./electricity_analyzer
-   
-   On Windows:
-   
-   electricity_analyzer.exe
 
 📋 Project Limitations
 
